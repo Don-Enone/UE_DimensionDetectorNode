@@ -1,4 +1,5 @@
 # DimensionDetector
+<img width="760" height="647" alt="屏幕截图 2026-05-26 233218" src="https://github.com/user-attachments/assets/0e158122-7b9f-48b3-a98e-0b008122ff96" />
 
 DimensionDetector is a lightweight Unreal Engine material editor plugin that adds a custom **Dimension Detector** node.
 
