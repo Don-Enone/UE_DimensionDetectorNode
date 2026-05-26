@@ -1,0 +1,19 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "Dimension Detector",
+	"Description": "Adds a material editor node that visualizes the connected input dimension as a color.",
+	"Category": "Materials",
+	"CreatedBy": "Codex",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "DimensionDetector",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
